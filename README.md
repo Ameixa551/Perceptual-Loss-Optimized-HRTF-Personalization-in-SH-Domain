@@ -1,1 +1,1 @@
-# perceptual-loss-optimized-HRTF-personalization-in-SH-Domain
+# PERCEPTUAL LOSS OPTIMIZED HRTF PERSONALIZATION IN SPHERICAL HARMONIC DOMAIN
